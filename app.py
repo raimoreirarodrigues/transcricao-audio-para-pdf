@@ -27,25 +27,7 @@ def sanitize_text(text: str) -> str:
         return ""
 
     # Dicionário de substituições automáticas
-    replacements = {
-        "A de migrantes vivem em presa": "Olá, vivo empresas",
-        "o civilização": "eu me chamo",
-        "Michel": "Michele",
-        "e o que eu falo": "com quem eu falo?",
-        "O atarde": "Boa tarde",
-        "bem sobre ele": "da empresa",
-        "bem presa": "da empresa",
-        "A já vista": "Haja vista",
-        "rai, morrer a Rodrigo": "Raí Moreira Rodrigues",
-        "correta?": "correto?",
-        ", meio apreente": "63",
-        "SMES": "SMS",
-        "Tolkien": "Token",
-        "mister":"Michele",
-        "E como eu viver utilizado apenas para a backup e o necessário":"Como estava sendo utilizado apenas como backup",
-        "E la":"E já",
-        "Cara aí, não.":"Não foi nessa data"
-    }
+    replacements = {}
 
     for wrong, right in replacements.items():
         text = text.replace(wrong, right)

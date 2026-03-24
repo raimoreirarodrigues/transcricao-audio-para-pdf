@@ -25,7 +25,7 @@ def sanitize_text(text: str) -> str:
     """
     if not text:
         return ""
-
+ 
     # Dicionário de substituições automáticas
     replacements = {}
 

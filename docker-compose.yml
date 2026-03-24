@@ -1,0 +1,10 @@
+services:
+  transcription-api:
+    build: .
+    container_name: transcritor_pdf
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+      - ./outputs:/app/outputs  # Pasta para os PDFs gerados
+    restart: always
